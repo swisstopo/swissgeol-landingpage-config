@@ -77,13 +77,6 @@ body {
   gap: 6px;
 }
 
-.bp-header__login {
-  display: none;
-  &:visited {
-    color: white;
-  }
-}
-
 @media (min-width: 768px) {
   .bp-header {
     padding: 40px 212px;
