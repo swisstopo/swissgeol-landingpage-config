@@ -1,5 +1,5 @@
 # === Build stage ===
-FROM node:22.5.1-slim AS build
+FROM node:22.23.5-slim AS build
 
 ARG APP_VERSION
 
@@ -14,11 +14,11 @@ WORKDIR /app
 COPY . .
 
 RUN npm version ${APP_VERSION} --no-commit-hooks --no-git-tag-version \
- && npm install \
- && npm run build --omit=dev
+ && npm ci --omit=dev \
+ && npm run build
 
 # === Production stage ===
-FROM node:22.5.1-slim
+FROM node:22.23.5-slim
 
 ARG APP_VERSION
 
