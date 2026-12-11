@@ -1,12 +1,24 @@
 # Changelog
 
-## [v1.8.0]
+## [v1.9.0]
 
 ### Added
 
 ### Changed
 
 - Removes CMS Login-Button from the landing page to not confuse users
+
+### Fixed
+
+- Docker build dependency resolution
+
+## [v1.8.0]
+
+### Added
+
+### Changed
+
+- Modified e-mail link in the footer
 
 ### Fixed
 
